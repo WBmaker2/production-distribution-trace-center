@@ -3,7 +3,7 @@
 ## 판정 기준
 
 - 감사일: 2026-08-30
-- 기준: `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/references/asset-safety.md`
+- 기준: `~/.codex/skills/education-webapp-redesign/references/asset-safety.md`
 - 이미지 안에 경로 정답·토큰 수치·지도·라벨·로고를 넣지 않습니다.
 - 원본은 삭제·덮어쓰기하지 않습니다. 새 자산이 필요하면 의미가 드러나는 `-v2` 파일로 추가하고 모든 참조와 롤백 경로를 기록합니다.
 

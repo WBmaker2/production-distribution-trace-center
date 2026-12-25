@@ -37,10 +37,10 @@
 
 | 역할 | 상태 | 실제 경로 | 적용 시점 |
 |---|---|---|---|
-| `$impeccable` | available | `/Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md` | 2026-08-30, 초기 감사·최종 검수 규칙 로드 |
-| `$ui-ux-pro-max` | available (Stage 0 파일 검사) / 활성 목록 재검색 확인 필요 | `/Users/kimhongnyeon/.codex/skills/ui-ux-pro-max/SKILL.md` | 2026-08-30, 디자인 시스템 규칙·검색 CLI 로드 |
-| `$redesign-existing-projects` | available | `/Users/kimhongnyeon/.codex/skills/redesign-existing-projects/SKILL.md` | 2026-08-30, 기존 코드 보존 규칙 로드 |
-| `$imagegen` | provided-by-Codex | `/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md` | 2026-08-30, 일반 개념 자산 안전 규칙 로드 |
+| `$impeccable` | available | `~/.codex/skills/impeccable/SKILL.md` | 2026-08-30, 초기 감사·최종 검수 규칙 로드 |
+| `$ui-ux-pro-max` | available (Stage 0 파일 검사) / 활성 목록 재검색 확인 필요 | `~/.codex/skills/ui-ux-pro-max/SKILL.md` | 2026-08-30, 디자인 시스템 규칙·검색 CLI 로드 |
+| `$redesign-existing-projects` | available | `~/.codex/skills/redesign-existing-projects/SKILL.md` | 2026-08-30, 기존 코드 보존 규칙 로드 |
+| `$imagegen` | provided-by-Codex | `~/.codex/skills/imagegen/SKILL.md` | 2026-08-30, 일반 개념 자산 안전 규칙 로드 |
 
 `ui-ux-pro-max`는 Stage 0에서 고정 경로와 필수 파일이 확인되었으나 현재 대화의 활성 Skill 목록에는 표시되지 않았습니다. 구현 전 실제 로드가 계속 불가능하면 코드·이미지 변경을 중지하고 Codex 런타임 갱신을 요청합니다. 현재는 파일 직접 로드와 제공된 검색 CLI의 출력만 설계 근거로 사용하고, 외부 설치·다운로드는 하지 않습니다.
 
